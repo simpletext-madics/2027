@@ -15,4 +15,4 @@ title: Important dates
 * **TBA (May/June 2027)**: Submission of Participant Papers [CEUR-WS]
 * **TBA (June 2027):** Notification of Acceptance for Participant Papers [CEUR-WS]
 * **TBA (July 2027)**: Camera Ready Copy of Participant Papers
-* **14-17 September 2027**: CLEF 2027 Conference, Bucharest, Romania
+* **7-10 September 2027**: CLEF 2027 Conference, Bucharest, Romania
